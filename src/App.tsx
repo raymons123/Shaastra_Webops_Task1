@@ -1,13 +1,13 @@
 import'./App.css'
-import globe3D from './components/Hero'
+import Globe3D from './components/Hero'
 function App() {
 
   return (
     
-    <globe3D />
+    <Globe3D />
 
     
   )
 }
 
-export default app
+export default App
