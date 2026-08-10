@@ -8,7 +8,7 @@ import Login from './Login'
 
 type Products = {
   id: number
-  name: String
+  name: string
   price: number
 }
 
@@ -19,43 +19,13 @@ type CartItem = Products & {
 function App() {
 
   const [cart, setCart] = useState<CartItem[]>([])
-  const [isLoggedIn, setIsLoggedIn] = useState(false)
 
   return (
     <Routes>
-
-      <Route
-        path="/"
-        element={<Globe3D />}
-      />
-
-      <Route
-        path="/login"
-        element={
-          <Login setIsLoggedIn={setIsLoggedIn} />
-        }
-      />
-
-      <Route
-        path="/explore"
-        element={
-          <Explore
-            cart={cart}
-            setCart={setCart}
-          />
-        }
-      />
-
-      <Route
-        path="/cart"
-        element={
-          <Cart
-            cart={cart}
-            setCart={setCart}
-          />
-        }
-      />
-
+      <Route path="/" element={<Globe3D />}/>
+      <Route path="/login" element={<Login/>}/>
+      <Route path="/explore" element={<Explore cart={cart} setCart={setCart}/>}/>
+      <Route path="/cart" element={<Cart cart={cart} setCart={setCart}/>}/>
     </Routes>
   )
 }

@@ -87,7 +87,7 @@ function Explore({ cart, setCart }: ExploreProps) {
       </div>
 
 
-      /* Products */
+      {/* Products */}
 
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
 
@@ -128,7 +128,7 @@ function Explore({ cart, setCart }: ExploreProps) {
       </div>
 
 
-      /* Cart Preview */
+      {/* Cart Preview */}
 
       <div className="mt-10 bg-white rounded-xl p-6 shadow">
 

@@ -1,11 +1,7 @@
 import { useState } from "react"
 import { useNavigate } from "react-router-dom"
 
-type LoginProps = {
-  setIsLoggedIn: React.Dispatch<React.SetStateAction<boolean>>
-}
-
-function Login({ setIsLoggedIn }: LoginProps) {
+function Login() {
 
   const [email, setEmail] = useState("")
   const [password, setPassword] = useState("")
@@ -19,7 +15,6 @@ function Login({ setIsLoggedIn }: LoginProps) {
       return
     }
 
-    setIsLoggedIn(true)
     navigate("/")
   }
 
